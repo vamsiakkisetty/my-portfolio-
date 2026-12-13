@@ -59,7 +59,7 @@ function App() {
         h('div', null, h('p', null, 'I am a B.Tech Computer Science and Engineering student with a strong interest in web development. I enjoy turning ideas into responsive, useful applications.'), h('p', null, 'My current focus is building full-stack web applications with Python and Django, while continually improving my frontend skills.'))
       ),
       h('div', { className: 'info-cards' },
-        h('article', { className: 'glass info-card' }, h('small', null, 'EDUCATION'), h('h3', null, 'B.Tech / CSE'), h('p', null, 'Sir Venkateswara Perumal College of Engineering and Technology'), h('span', null, 'Expected 2029')),
+        h('article', { className: 'glass info-card' }, h('small', null, 'EDUCATION'), h('h3', null, 'B.Tech / CSE'), h('p', null, 'Sri Venkateswara Perumal College of Engineering and Technology'), h('span', null, 'Expected 2029')),
         h('article', { className: 'glass info-card' }, h('small', null, 'TOOLKIT'), h('h3', null, 'Full-stack foundations'), h('p', null, 'HTML5 · CSS3 · JavaScript ES6 · Python · Django · SQL · Bootstrap · Sass'))
       )
     ),
